@@ -9,6 +9,6 @@ After you clone the repository, the first thing you should do is to open the "db
 
 ## Windows and Linux Users:
 1) Open up a Terminal and execute the following commands: 
-`export FLASK_APP`
-`flask run`
+`export FLASK_APP`\n
+`flask run`\n
 If everything goes right, a link to your localhost should appear in the console.
