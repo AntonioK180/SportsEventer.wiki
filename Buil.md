@@ -1,6 +1,6 @@
 # Building & Running the Project on Localhost
 
-Requirements:
+## Requirements:
 - Flask for Python3.x
 - MySQL database
 - MySQL Connector for Python3.x
