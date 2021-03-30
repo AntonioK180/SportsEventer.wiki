@@ -11,4 +11,4 @@ After you clone the repository, the first thing you should do is to open the "db
 1) Open up a Terminal and execute the following commands:   
 `export FLASK_APP`  
 `flask run`  
-If everything goes right, a link to your localhost should appear in the console.
+If everything goes right, a link to your localhost should appear in the Terminal.
