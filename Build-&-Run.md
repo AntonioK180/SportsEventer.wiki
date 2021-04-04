@@ -9,7 +9,16 @@ After you clone the repository, the first thing you should do is to open the "db
 Create a database with the name "SportsEventer".
 
 ## Windows and Linux Users:
-1) Open up a Terminal and execute the following commands:   
+1) In the folder, where the project is, create a file and name it "db.yaml". Format the file in exactly this way:   
+```
+mysql_host: 'localhost'
+mysql_user: '*your user*'
+mysql_password: '*your pasword*'
+mysql_db: 'SportsEventer'
+```  
+And then save it.  
+  
+2) Open up a Terminal and execute the following commands:   
 `export FLASK_APP`  
 `flask run`  
 If everything goes right, a link to your localhost should appear in the Terminal.
