@@ -12,4 +12,6 @@
  => After getting to know jQuery and AJAX calls, I think it will be much easier for me to understand how more complex JS tools work!  
 
 # Why Bootstrap?
- => This is a simpler question. Making UI with pure CSS is IMPOSSIBLE. We needed a simple tool, and just used what our classmates recommended us - Bootsrtap Studio.
+ => This is a simpler question. Making UI with pure CSS is IMPOSSIBLE. We needed a simple tool, and just used what our classmates recommended us - Bootsrtap Studio.  
+
+# Why MySQL?
