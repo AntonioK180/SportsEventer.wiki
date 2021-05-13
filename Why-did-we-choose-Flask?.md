@@ -1,0 +1,5 @@
+# Why Flask?
+
+   When we decided, that we are going to build a fully functional website, we had to choose the technologies, that we are going to use. For the Backend our weapon of choice was Flask. Both me and Daniel had previous experience working with Python and Flask and we thought that we would be able to reuse some code from other projects that we have been working on (Completely wrong!).
+
+   Developing the models for our objects (User, Event) was very easy in Python. The fact that virtually everything is public and you don't have to deal with getters and setters really makes everything much easier. Creating and managing all our REST endpoints also was not very complicated. Although Flask provides a tool for automatically making a model RESTFul, I like to have a bit more control on what is happening and also make things more flexible. We manually coded how the Event's and User's data is manipulated and then used a simple JSONEncoder to format the data.
