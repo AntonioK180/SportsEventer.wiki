@@ -1,5 +1,2 @@
-UNIT TESTS
-
-AUTOMATION TESTS
-
-INTEGRATION TESTS
+## Unit Tests  
+Individual bits of source code are tested in order to locate where exactly is the problem. Each test depends on a different portion of the code and no data is transferred between the tests. Multiple aspects of one function can be observed in one single unit test. Personally these are my favorite type of tests, because there is not thing as 'too many' and although they run slowly, they really well fit my style of coding. My favorite thing to do in the evening is to run all N tests and see "Ran N tests.   OK". If there are failures, I log them in the Kanban Board and leave them for tomorrow (or someone else) :D!
