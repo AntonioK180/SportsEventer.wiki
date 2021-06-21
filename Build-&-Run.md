@@ -27,7 +27,7 @@ And then save it.
 `export FLASK_APP`  
 `flask run`  
 
-(WINDOWS)
+(WINDOWS)  
 `python -m flask run`
 
 If everything goes right, a link to your localhost should appear in the Terminal.
