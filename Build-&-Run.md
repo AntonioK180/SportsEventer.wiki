@@ -21,8 +21,13 @@ And then save it.
 
 3) Copy the code that is in the 'database.sql' file and paste it in a MySQL Terminal.
 
-4) Open up a Terminal and execute the following commands:   
+4) Open up a Terminal and execute the following commands:
+
+(LINUX)   
 `export FLASK_APP`  
 `flask run`  
+
+(WINDOWS)
+`python -m flask run`
 
 If everything goes right, a link to your localhost should appear in the Terminal.
