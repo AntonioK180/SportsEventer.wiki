@@ -15,3 +15,4 @@
  => This is a simpler question. Making UI with pure CSS is IMPOSSIBLE. We needed a simple tool, and just used what our classmates recommended us - Bootsrtap Studio.  
 
 # Why MySQL?
+ => At first we wanted to use SQLite, but this wouldn't have been enough for the models that we wanted to use. Our next choice was MySQL, because this is what we have the most experience with, since we learn it at school. This turned out to have its pros and cons. The main problem being that our python connector is a bit old and there are some issues with queries being executed at the same time. This problem doesn't have a simple solution and in the future we might have to switch to a more modern way of connecting to the DB.
