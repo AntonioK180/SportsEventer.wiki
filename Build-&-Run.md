@@ -4,6 +4,7 @@
 - Python 3.x                            (https://www.python.org/downloads/)
 - MySQL database                        (https://www.mysql.com/downloads/)
 - PyYAML                                (https://pypi.org/project/PyYAML/)
+- Google Chrome and Chromedriver        (not mandatory, needed only for the tests)
 
 
 1) Clone the repository on your machine.   
